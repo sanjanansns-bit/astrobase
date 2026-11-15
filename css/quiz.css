@@ -1,0 +1,56 @@
+/* =========================================================
+   quiz.css – styles only for quiz.html (Member 3)
+   ========================================================= */
+.level-card { text-align: center; border: 2px solid var(--card-border); font: inherit; color: inherit; width: 100%; position: relative; }
+.level-card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(circle at 50% 0, var(--accent), transparent 70%); opacity: .25; pointer-events: none; }
+.level-icon { display: block; font-size: 3.6rem; margin-bottom: 6px; }
+.level-card h3 { font-size: 1.7rem; color: var(--accent); }
+.level-card p { color: var(--muted); font-size: .95rem; margin: 6px 0 12px; }
+.level-meta { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; font-size: .85rem; font-weight: 800; }
+.level-meta span { background: rgba(255,255,255,.1); padding: 3px 12px; border-radius: 999px; }
+
+.play-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.score-live { font-weight: 800; font-size: 1.1rem; }
+.score-live b { color: var(--yellow); }
+.question-card { max-width: 780px; margin: 0 auto; }
+.q-count { color: var(--teal); font-weight: 800; margin-bottom: 8px; }
+#q-text { margin-bottom: 20px; }
+
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.choice {
+  display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer;
+  background: rgba(255,255,255,.09); border: 3px solid var(--card-border); border-radius: 20px;
+  padding: 14px 16px; color: var(--text); font: inherit; font-weight: 800; font-size: 1.05rem;
+  transition: transform .15s, border-color .15s, background .15s;
+}
+.choice:hover:not(:disabled) { transform: translateY(-4px); border-color: var(--yellow); background: rgba(255,217,61,.12); }
+.choice .letter { display: grid; place-items: center; flex-shrink: 0; width: 38px; height: 38px; border-radius: 50%; background: var(--purple); font-family: var(--font-head); }
+.choice:disabled { cursor: default; }
+.choice.correct { border-color: var(--green); background: rgba(61,220,132,.25); animation: pop .35s; }
+.choice.correct .letter { background: var(--green); color: #053b1d; }
+.choice.wrong { border-color: var(--red); background: rgba(255,93,108,.22); animation: shake .4s; }
+.choice.wrong .letter { background: var(--red); }
+.choice .mark { margin-left: auto; font-size: 1.5rem; }
+
+.feedback { margin: 18px 0; padding: 14px 18px; border-radius: 18px; font-weight: 700; animation: pop .3s; }
+.feedback.good { background: rgba(61,220,132,.18); border: 2px solid var(--green); }
+.feedback.bad { background: rgba(255,93,108,.16); border: 2px solid var(--red); }
+.feedback b { font-family: var(--font-head); font-size: 1.25rem; display: block; }
+
+/* Results */
+.result-card { max-width: 640px; margin: 0 auto; text-align: center; }
+.result-score { font-family: var(--font-head); font-size: 4.5rem; color: var(--yellow); line-height: 1; margin: 10px 0; }
+.result-stars { font-size: 3rem; letter-spacing: 6px; }
+.result-list { text-align: left; margin: 18px 0; display: grid; gap: 8px; }
+.result-row { display: flex; gap: 10px; align-items: flex-start; background: rgba(255,255,255,.07); border-radius: 14px; padding: 8px 14px; font-size: .95rem; }
+.result-row.ok { border-left: 5px solid var(--green); }
+.result-row.no { border-left: 5px solid var(--red); }
+.result-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 18px; }
+.badge-pop { display: inline-block; margin: 6px; padding: 8px 16px; border-radius: 999px; background: rgba(255,217,61,.18); border: 1px solid var(--yellow); font-weight: 800; }
+
+@media (max-width: 640px) { .choices { grid-template-columns: 1fr; } .result-score { font-size: 3.4rem; } }
+
+/* ---- Version 2: lifeline + combo ---- */
+.helper-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; font-size: .88rem; }
+.choice.removed { opacity: .18; text-decoration: line-through; pointer-events: none; }
+.combo { color: var(--orange); font-weight: 800; margin-left: 8px; }

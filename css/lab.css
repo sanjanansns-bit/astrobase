@@ -1,0 +1,50 @@
+/* =========================================================
+   lab.css – styles only for lab.html
+   ========================================================= */
+.lab-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+.lab-tab { background: var(--card); color: var(--text); border: 2px solid var(--card-border); border-radius: 999px; padding: 10px 18px; font: inherit; font-weight: 800; cursor: pointer; }
+.lab-tab:hover { border-color: var(--yellow); }
+.lab-tab.on { background: var(--purple); border-color: var(--yellow); }
+.lab-panel h2 { margin-bottom: 6px; }
+.small { font-size: .85rem; margin-top: 14px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.lab-form { display: grid; gap: 6px; margin: 14px 0; max-width: 340px; }
+.lab-form.two { grid-template-columns: 1fr 1fr; max-width: 640px; gap: 14px; }
+.lab-form label { font-weight: 800; color: var(--teal); }
+.lab-form input, .lab-form select, .g-search { width: 100%; padding: 12px 16px; border-radius: 14px; border: 2px solid var(--card-border); background: rgba(255,255,255,.1); color: #fff; font: inherit; }
+.lab-form select option { color: #111; }
+.lab-form input:focus, .lab-form select:focus, .g-search:focus { outline: 3px solid var(--yellow); }
+
+.weight-grid, .age-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-top: 10px; }
+.w-card, .age-card { background: rgba(255,255,255,.08); border-radius: 18px; padding: 14px 10px; text-align: center; }
+.w-card .planet, .age-card .planet { display: block; margin: 0 auto 8px; }
+.w-card b, .age-card b { display: block; font-family: var(--font-head); font-size: 1.5rem; color: var(--yellow); }
+.w-card span, .age-card span { font-size: .85rem; color: var(--muted); }
+.age-card small { display: block; margin-top: 4px; color: var(--teal); font-weight: 800; font-size: .78rem; }
+
+.travel-out { margin-top: 12px; background: rgba(255,255,255,.08); border-radius: 18px; padding: 18px; font-size: 1.1rem; }
+.travel-out .time { display: block; font-family: var(--font-head); font-size: 1.9rem; color: var(--yellow); margin: 6px 0; }
+
+.mem-top { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; margin: 12px 0; font-weight: 800; }
+.mem-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; max-width: 560px; }
+.mem-card { aspect-ratio: 1; border-radius: 16px; border: 2px solid var(--card-border); background: linear-gradient(135deg, var(--purple), #3a2a9f); color: #fff; font: inherit; font-weight: 800; cursor: pointer; display: grid; place-items: center; padding: 4px; transition: transform .25s; }
+.mem-card:hover:not(:disabled) { transform: scale(1.05); }
+.mem-card .face { display: none; text-align: center; }
+.mem-card .back { font-size: 2rem; }
+.mem-card.flipped, .mem-card.matched { background: rgba(255,255,255,.14); }
+.mem-card.flipped .face, .mem-card.matched .face { display: block; }
+.mem-card.flipped .back, .mem-card.matched .back { display: none; }
+.mem-card.matched { border-color: var(--green); }
+.mem-card .face .planet { margin: 0 auto; }
+
+.g-list { display: grid; gap: 10px; margin-top: 14px; }
+.g-item { background: rgba(255,255,255,.08); border-radius: 14px; padding: 12px 16px; }
+.g-item b { color: var(--yellow); font-family: var(--font-head); font-size: 1.1rem; }
+.g-item.flash { outline: 3px solid var(--yellow); }
+
+@media (max-width: 600px) {
+  .lab-form.two { grid-template-columns: 1fr; }
+  .mem-grid { gap: 6px; }
+  .lab-tab { padding: 8px 12px; font-size: .9rem; }
+}

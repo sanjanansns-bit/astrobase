@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Zone – AstroBase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+  <div id="nav-root"></div>
+
+  <main class="container">
+    <!-- 1) Choose a level -->
+    <section id="view-levels">
+      <h1 class="page-title">❓ Quiz Zone</h1>
+      <p class="page-sub">Each quiz has 5 random questions. Every correct answer earns points!</p>
+      <div id="level-grid" class="grid-3"></div>
+    </section>
+
+    <!-- 2) Answer questions -->
+    <section id="view-play" class="hidden">
+      <div class="play-top">
+        <button class="btn btn-ghost btn-small" id="quit-btn" type="button">← Quit quiz</button>
+        <span id="level-pill" class="tag"></span>
+        <span class="score-live">🏆 Score: <b id="live-score">0</b> <span id="combo" class="combo"></span></span>
+      </div>
+      <div class="progress" style="margin:14px 0 20px"><div id="quiz-bar" class="progress-fill"></div></div>
+      <article class="card question-card">
+        <p class="q-count" id="q-count"></p>
+        <h2 id="q-text"></h2>
+        <div class="helper-row"><button class="btn btn-ghost btn-small" id="lifeline-btn" type="button">✂️ 50:50 helper</button><span class="muted">Hides two wrong answers. One use per round.</span></div>
+        <div id="choices" class="choices"></div>
+        <div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div>
+        <div class="center"><button class="btn btn-orange hidden" id="next-btn" type="button">Next ➜</button></div>
+      </article>
+    </section>
+
+    <!-- 3) Results -->
+    <section id="view-result" class="hidden"></section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/missions-data.js"></script>
+  <script src="js/rewards.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/learn-data.js"></script>
+  <script src="js/glossary-data.js"></script>
+  <script src="js/quiz-data.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/cosmo.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

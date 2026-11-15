@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mission Training Zone – AstroBase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/missions.css">
+</head>
+<body>
+  <div id="nav-root"></div>
+
+  <main class="container">
+    <!-- LIST VIEW: the five mission cards -->
+    <section id="mission-list">
+      <h1 class="page-title">🛰️ Mission Training Zone</h1>
+      <p class="page-sub">Finish a mission to unlock the next one. Fewer mistakes = more stars!</p>
+      <div class="progress-label"><span>Missions completed</span><span id="mission-summary">0 / 5</span></div>
+      <div class="progress" style="margin-bottom:26px"><div id="mission-bar" class="progress-fill"></div></div>
+      <div id="mission-grid" class="mission-grid"></div>
+    </section>
+
+    <!-- DETAIL VIEW: one mission (filled by missions.js) -->
+    <section id="mission-detail" class="hidden"></section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/missions-data.js"></script>
+  <script src="js/rewards.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/learn-data.js"></script>
+  <script src="js/glossary-data.js"></script>
+  <script src="js/quiz-data.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/cosmo.js"></script>
+  <script src="js/nasa.js"></script>
+  <script src="js/missions.js"></script>
+</body>
+</html>

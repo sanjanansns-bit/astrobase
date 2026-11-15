@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Learning Zone – AstroBase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/learn.css">
+</head>
+<body>
+  <div id="nav-root"></div>
+
+  <main class="container">
+    <!-- LIST VIEW: all topic cards -->
+    <section id="topic-list">
+      <h1 class="page-title">📚 Space Learning Zone</h1>
+      <p class="page-sub">Pick a topic, read the facts, then press <b>"I learned this!"</b> to earn points.</p>
+      <div class="progress-label"><span>Topics learned</span><span id="learned-count">0 / 8</span></div>
+      <div class="progress" style="margin-bottom:26px"><div id="learned-bar" class="progress-fill"></div></div>
+      <div class="search-row">
+        <label for="topic-search" class="sr-only">Search topics</label>
+        <input id="topic-search" type="search" placeholder="🔍 Search topics (try: moon, rocket, Mars)" autocomplete="off">
+      </div>
+      <div id="topic-grid" class="grid-4"></div>
+      <p id="no-results" class="card hidden" style="text-align:center">😮 No topics match. Try another word, or ask Cosmo!</p>
+    </section>
+
+    <!-- DETAIL VIEW: one topic (filled by learn.js) -->
+    <section id="topic-detail" class="hidden"></section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/missions-data.js"></script>
+  <script src="js/rewards.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/learn-data.js"></script>
+  <script src="js/glossary-data.js"></script>
+  <script src="js/quiz-data.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/cosmo.js"></script>
+  <script src="js/nasa.js"></script>
+  <script src="js/learn.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+/* =========================================================
+   home.css – styles only for index.html (Member 1)
+   ========================================================= */
+.hero {
+  display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px; align-items: center;
+  min-height: 460px; margin-bottom: 30px;
+}
+.eyebrow {
+  display: inline-block; padding: 4px 16px; border-radius: 999px; margin-bottom: 12px;
+  background: rgba(255, 217, 61, .14); border: 1px solid rgba(255, 217, 61, .45);
+  color: var(--yellow); font-weight: 800; font-size: .95rem;
+}
+.hero h1 { margin-bottom: 14px; }
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 540px; margin-bottom: 24px; }
+.hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+.rank-line { margin-top: 18px; font-weight: 800; color: var(--teal); }
+
+.hero-art { position: relative; min-height: 400px; display: grid; place-items: center; }
+.hero-astronaut { position: relative; z-index: 2; filter: drop-shadow(0 20px 30px rgba(0, 0, 0, .45)); }
+.wave-arm { transform-origin: 157px 130px; animation: wave 2.2s ease-in-out infinite; }
+@keyframes wave { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-16deg); } }
+.deco { position: absolute; border-radius: 50%; }
+.deco-sun {
+  width: 120px; height: 120px; top: 6%; right: 6%;
+  background: radial-gradient(circle at 40% 40%, #fff6a5, #ffb300 55%, #ff6d00);
+  box-shadow: 0 0 70px rgba(255, 179, 0, .75); animation: float 7s ease-in-out infinite;
+}
+.deco-saturn {
+  width: 70px; height: 70px; bottom: 10%; left: 4%;
+  background: radial-gradient(circle at 32% 30%, #fff0c4, #e3c27a 60%, #b8924a);
+  box-shadow: inset -8px -8px 16px rgba(0, 0, 0, .4);
+  animation: float 8s ease-in-out infinite reverse;
+}
+.deco-saturn::after {
+  content: ""; position: absolute; left: -40%; right: -40%; top: 36%; height: 28%;
+  border: 5px solid rgba(240, 220, 170, .9); border-radius: 50%; transform: rotate(-18deg);
+}
+.deco-mars {
+  width: 46px; height: 46px; bottom: 26%; right: 2%;
+  background: radial-gradient(circle at 32% 30%, #ff9d7a, #c1440e 70%, #8f2f08);
+  box-shadow: inset -6px -6px 12px rgba(0, 0, 0, .4); animation: float 5s ease-in-out infinite;
+}
+.speech {
+  position: absolute; z-index: 3; top: 2%; left: -6%; max-width: 190px;
+  background: #fff; color: #1b1f6b; font-weight: 800; font-size: .95rem; line-height: 1.3;
+  padding: 10px 16px; border-radius: 20px 20px 20px 4px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .35); animation: pop .6s .5s both;
+}
+
+.info-row { margin-bottom: 24px; }
+.fact-card { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.fact-text { font-size: 1.25rem; font-weight: 700; flex: 1; }
+.mini-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; }
+.mini-stats .stat-box { background: rgba(255, 255, 255, .06); border-radius: 18px; padding: 10px 6px; }
+.mini-stats .big { font-size: 1.9rem; }
+
+.apod-card { margin-bottom: 36px; }
+.apod-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.apod-body { display: grid; grid-template-columns: 1fr 1.1fr; gap: 24px; align-items: start; }
+.apod-media { position: relative; border-radius: 20px; overflow: hidden; background: rgba(0, 0, 0, .3); min-height: 240px; display: grid; place-items: center; }
+.apod-media img { width: 100%; height: 100%; max-height: 380px; object-fit: cover; }
+.apod-emoji { font-size: 6rem; padding: 40px; background: radial-gradient(circle, #3a2a9f, #0b1033); width: 100%; text-align: center; animation: float 6s ease-in-out infinite; }
+.apod-text h3 { font-size: 1.5rem; margin-bottom: 4px; }
+.apod-date { color: var(--muted); font-size: .9rem; margin-bottom: 10px; }
+.apod-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+.skeleton {
+  grid-column: 1 / -1; text-align: center; padding: 50px 10px; font-weight: 800; color: var(--muted);
+  border-radius: 20px; background: linear-gradient(90deg, rgba(255,255,255,.04), rgba(255,255,255,.12), rgba(255,255,255,.04));
+  background-size: 200% 100%; animation: shimmer 1.6s linear infinite;
+}
+@keyframes shimmer { to { background-position: -200% 0; } }
+.notice { margin-bottom: 10px; font-size: .95rem; color: var(--yellow); font-weight: 700; }
+
+.section-title { margin-bottom: 18px; text-align: center; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.feature { text-align: center; }
+.feature-icon { display: block; font-size: 3.2rem; margin-bottom: 8px; transition: transform .3s; }
+.feature:hover .feature-icon { transform: scale(1.25) rotate(-8deg); }
+.feature p { color: var(--muted); font-size: .95rem; }
+
+@media (max-width: 960px) {
+  .hero { grid-template-columns: 1fr; text-align: center; }
+  .lead { margin-left: auto; margin-right: auto; }
+  .hero-actions { justify-content: center; }
+  .hero-art { min-height: 340px; }
+  .speech { left: 6%; }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .apod-body { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .grid-4 { grid-template-columns: 1fr; }
+  .mini-stats .big { font-size: 1.5rem; }
+  .btn-big { width: 100%; }
+}
+
+/* ---- Version 2: daily challenge + 5 feature cards ---- */
+.daily-card { margin-bottom: 24px; }
+.daily-card h2 { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.daily-opts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 14px 0; }
+.daily-opts .pick-btn { background: var(--card); border: 2px solid var(--card-border); border-radius: 16px; padding: 14px; color: var(--text); font: inherit; font-weight: 800; cursor: pointer; transition: transform .2s, border-color .2s; }
+.daily-opts .pick-btn:hover:not(:disabled) { transform: translateY(-3px); border-color: var(--yellow); }
+.daily-opts .pick-btn.correct { border-color: var(--green); background: rgba(61,220,132,.25); }
+.daily-opts .pick-btn.wrong { border-color: var(--red); background: rgba(255,93,108,.22); }
+.feature-grid { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 1100px) { .feature-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) { .feature-grid { grid-template-columns: repeat(2, 1fr); } .daily-opts { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .feature-grid { grid-template-columns: 1fr; } }

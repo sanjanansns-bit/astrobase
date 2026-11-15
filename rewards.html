@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rewards – AstroBase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+  <div id="nav-root"></div>
+
+  <main class="container">
+    <h1 class="page-title">🏅 Rewards Centre</h1>
+    <p class="page-sub">Earn stars and points, climb the ranks and collect every badge!</p>
+
+    <!-- Totals + rank -->
+    <section class="grid-3">
+      <div class="card stat-box"><div class="big" id="r-points">0</div><div>🏆 Total Points</div></div>
+      <div class="card stat-box"><div class="big" id="r-stars">0</div><div>⭐ Stars (max <span id="r-maxstars">15</span>)</div></div>
+      <div class="card stat-box"><div class="big" id="r-badges">0</div><div>🏅 Badges (of <span id="r-totalbadges">14</span>)</div></div>
+    </section>
+
+    <section class="card section-gap">
+      <h3 id="rank-title">Your rank</h3>
+      <div class="progress-label"><span id="rank-from"></span><span id="rank-to"></span></div>
+      <div class="progress"><div id="rank-bar" class="progress-fill"></div></div>
+      <div id="rank-ladder" class="rank-ladder"></div>
+    </section>
+
+    <!-- Badges -->
+    <section class="section-gap">
+      <h2>🏅 Achievement Badges</h2>
+      <div id="badge-grid" class="badge-grid"></div>
+    </section>
+
+    <!-- How to earn -->
+    <section class="card section-gap">
+      <h2>💡 How to Earn Rewards</h2>
+      <ul class="earn-list">
+        <li>🛰️ <b>Finish a mission:</b> +<span id="e-mission">50</span> points the first time, plus 1 to 3 ⭐ stars (fewer mistakes = more stars).</li>
+        <li>❓ <b>Answer quiz questions:</b> +<span id="e-easy">10</span> (Easy), +<span id="e-medium">15</span> (Medium) or +<span id="e-hard">20</span> (Hard) points for each correct answer.</li>
+        <li>📚 <b>Learn a topic:</b> +<span id="e-topic">10</span> points for each topic you finish in the Learning Zone.</li>
+        <li>🎯 <b>Daily Challenge:</b> +<span id="e-daily">5</span> points for a right answer on the Home page, once a day.</li>
+        <li>🔬 <b>Space Lab:</b> +<span id="e-lab">5</span> points the first time you try each of the 4 tools, and +<span id="e-memory">10</span> for your first memory-game win.</li>
+        <li>🔥 <b>Quiz combo:</b> +<span id="e-combo">5</span> bonus points for every correct answer from the 3rd in a row.</li>
+        <li>🔓 <b>Unlock missions:</b> finishing a mission unlocks the next one.</li>
+      </ul>
+    </section>
+
+    <!-- Mission stars -->
+    <section class="section-gap">
+      <h2>🔓 Mission Unlock Path</h2>
+      <div id="mission-path" class="mission-path"></div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/missions-data.js"></script>
+  <script src="js/rewards.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/learn-data.js"></script>
+  <script src="js/glossary-data.js"></script>
+  <script src="js/quiz-data.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/cosmo.js"></script>
+  <script src="js/rewards-page.js"></script>
+</body>
+</html>

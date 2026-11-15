@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astronaut Profile – AstroBase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+  <div id="nav-root"></div>
+
+  <main class="container">
+    <h1 class="page-title">👩‍🚀 Astronaut Profile</h1>
+    <p class="page-sub">Your personal mission record.</p>
+
+    <!-- ID card -->
+    <section class="card id-card">
+      <div id="profile-astronaut" class="id-art"></div>
+      <div class="id-info">
+        <p class="muted">Astronaut name</p>
+        <h2 id="p-name">Cadet</h2>
+        <p id="p-rank" class="rank-line"></p>
+        <div class="suit-row"><span class="muted">Suit colour:</span><div id="suit-picker" class="suit-picker" role="group" aria-label="Choose suit colour"></div></div>
+        <form id="name-form" class="name-form">
+          <label for="name-input" class="muted">Change your name:</label>
+          <div class="name-row">
+            <input id="name-input" type="text" maxlength="16" placeholder="Type a new name" autocomplete="off">
+            <button class="btn btn-small btn-teal" type="submit">Save</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="grid-3 section-gap">
+      <div class="card stat-box"><div class="big" id="p-points">0</div><div>🏆 Total Points</div></div>
+      <div class="card stat-box"><div class="big" id="p-missions">0</div><div>🛰️ Missions Completed</div></div>
+      <div class="card stat-box"><div class="big" id="p-stars">0</div><div>⭐ Stars Earned</div></div>
+    </section>
+
+    <section class="grid-4 section-gap">
+      <div class="card stat-box"><div class="big" id="p-streak">0</div><div>Day streak</div></div>
+      <div class="card stat-box"><div class="big" id="p-best-streak">0</div><div>🏅 Best streak</div></div>
+      <div class="card stat-box"><div class="big" id="p-lab">0</div><div>🔬 Lab tools tried</div></div>
+      <div class="card stat-box"><div class="big" id="p-memory">–</div><div>🃏 Memory best</div></div>
+    </section>
+
+    <!-- Learning progress -->
+    <section class="card section-gap">
+      <h3>📈 Learning Progress</h3>
+      <div class="progress-label"><span id="lp-detail"></span><span id="lp-pct">0%</span></div>
+      <div class="progress"><div id="lp-bar" class="progress-fill"></div></div>
+      <div class="breakdown" id="lp-breakdown"></div>
+    </section>
+
+    <div class="grid-2 section-gap">
+      <!-- Completed missions -->
+      <section class="card">
+        <h3>🛰️ My Missions</h3>
+        <div id="p-mission-list" class="p-list"></div>
+      </section>
+      <!-- Quiz scores -->
+      <section class="card">
+        <h3>❓ Best Quiz Scores</h3>
+        <div id="p-quiz-list" class="p-list"></div>
+      </section>
+    </div>
+
+    <!-- Badges -->
+    <section class="card section-gap">
+      <h3>🏅 My Badges</h3>
+      <div id="p-badges" class="mini-badges"></div>
+    </section>
+
+    <section class="center section-gap">
+      <button id="reset-btn" class="btn btn-ghost btn-small" type="button">🗑️ Reset all my progress</button>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/missions-data.js"></script>
+  <script src="js/rewards.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/learn-data.js"></script>
+  <script src="js/glossary-data.js"></script>
+  <script src="js/quiz-data.js"></script>
+  <script src="js/settings.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/cosmo.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
