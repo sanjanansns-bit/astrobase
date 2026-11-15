@@ -200,3 +200,6 @@ Because only `js/storage.js` touches LocalStorage, you can replace its `get / up
 - **Friendly settings (⚙️):** bigger text, sound effects on/off, calm mode (fewer animations), skip-to-content link for keyboard users.
 - **Profile:** choose your astronaut suit colour; see streaks and lab stats.
 - **3 new badges:** Daily Explorer, Lab Scientist, Daily Hero.
+
+
+Website link: https://effortless-zabaione-35a80c.netlify.app/
